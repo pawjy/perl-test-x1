@@ -1,7 +1,6 @@
 AnyEvent~7.17
 Carp~1.50
-Filter::Util::Call~1.65
-Scalar::Util~1.70
+Filter::Util::Call~1.66
+Scalar::Util~1.71
 Term::ANSIColor~5.01
-Term::Table~0.028
 Test::More~1.302226
